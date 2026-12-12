@@ -1,0 +1,6 @@
+com\mycompany\calculadoraindicemc\dao\impl\RegistroIMCDAOImpl.class
+module-info.class
+com\mycompany\calculadoraindicemc\controller\CalculadoraController.class
+com\mycompany\calculadoraindicemc\dao\RegistroIMCDAO.class
+com\mycompany\calculadoraindicemc\App.class
+com\mycompany\calculadoraindicemc\model\RegistroIMC.class
